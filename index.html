@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة القهوة المختصة | Luxury Specialty Coffee</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader" class="preloader">
+        <div class="loader-box">
+            <div class="loader-icon"><i class="fa-solid fa-mug-hot"></i></div>
+            <span class="loader-title" data-i18n="brandName">محمصة وكوفي</span>
+            <div class="loader-bar"><span></span></div>
+        </div>
+    </div>
+
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <div class="fixed-video-wrapper">
+        <video class="hero-video" autoplay muted loop playsinline preload="auto">
+            <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="video-tint"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">
+                <span class="brand-icon"><i class="fa-solid fa-mug-hot"></i></span>
+                <span data-i18n="brandName">محمصة وكوفي</span>
+            </a>
+
+            <nav class="nav-links">
+                <a href="#cold-drinks" data-i18n="navCold">المشروبات الباردة</a>
+                <a href="#hot-drinks" data-i18n="navHot">المشروبات الساخنة</a>
+                <a href="#desserts" data-i18n="navDesserts">الحلويات والمخبوزات</a>
+                <a href="#reviews" data-i18n="navReviews">تقييمات العملاء</a>
+                <a href="#contact" data-i18n="navContact">تواصل معنا</a>
+            </nav>
+
+            <div class="controls">
+                <button id="lang-toggle" class="control-btn" aria-label="تبديل اللغة">
+                    <i class="fa-solid fa-globe"></i>
+                    <span id="lang-text">English</span>
+                </button>
+                <button id="theme-toggle" class="control-btn theme-btn" aria-label="تبديل المظهر">
+                    <i id="theme-icon" class="fa-solid fa-sun"></i>
+                    <span id="theme-text" data-i18n="lightMode">الوضع النهاري</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content reveal">
+            <span class="hero-badge">
+                <i class="fa-solid fa-sparkles"></i>
+                <span data-i18n="heroBadge">فن التحميص والقهوة المختصة</span>
+            </span>
+            <h1 data-i18n="heroTitle">تجربة قهوة استثنائية تأسر حواسك</h1>
+            <p data-i18n="heroSubtitle">ننتقي أندر محاصيل البن العالمية ونحضرها بشغف وإتقان لنمنحك لحظات من الفخامة في كل رشفة</p>
+            <div class="hero-btns">
+                <a href="#cold-drinks" class="cta-btn">
+                    <span data-i18n="exploreMenu">استكشف القائمة</span>
+                    <i class="fa-solid fa-arrow-down"></i>
+                </a>
+                <a href="https://maps.app.goo.gl/Qr8kNeD8RgMKysAA6?g_st=iw" target="_blank" rel="noopener noreferrer" class="cta-secondary">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-i18n="visitUs">زورونا الآن</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <main class="menu-wrapper">
+        <section id="cold-drinks" class="menu-section">
+            <div class="section-header reveal">
+                <span class="section-tag" data-i18n="coldTag">انتعاش فاخر</span>
+                <h2><i class="fa-solid fa-snowflake"></i> <span data-i18n="coldDrinksTitle">المشروبات الباردة</span></h2>
+            </div>
+
+            <div class="menu-flex-center">
+                <article class="menu-card reveal" data-price="18" data-cal="210">
+                    <div class="card-img">
+                        <span class="badge-top" data-i18n="bestSeller">الأكثر طلباً</span>
+                        <img src="آيس-سبانش-لاتيه.jpeg" alt="آيس سبانش لاتيه" loading="lazy">
+                        <span class="price">18 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item1Name">آيس سبانش لاتيه</h3>
+                        <p data-i18n="item1Desc">مزيج غني من الإسبريسو الفاخر والحليب البارد مع لمسة الحليب المكثف المحلى.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="20" data-cal="240">
+                    <div class="card-img">
+                        <img src="آيس-شيكن-وايت-موكا.jpeg" alt="آيس شيكن وايت موكا" loading="lazy">
+                        <span class="price">20 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item2Name">آيس شيكن وايت موكا</h3>
+                        <p data-i18n="item2Desc">جرعات إسبريسو مخفوقة بالثلج مع صوص الشوكولاتة البيضاء الكريمي والحليب الطازج.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="14" data-cal="10">
+                    <div class="card-img">
+                        <img src="آيس-أمريكانو.jpeg" alt="آيس أمريكانو" loading="lazy">
+                        <span class="price">14 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item3Name">آيس أمريكانو</h3>
+                        <p data-i18n="item3Desc">إسبريسو مزدوج محضر من أجود حبوب البن يُقدّم مع الماء المثلج لنكهة نقية ومنعشة.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="19" data-cal="230">
+                    <div class="card-img">
+                        <img src="آيس-سولتد-كرامل-لاتيه.jpeg" alt="آيس سولتد كرامل لاتيه" loading="lazy">
+                        <span class="price">19 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item4Name">آيس سولتد كرامل لاتيه</h3>
+                        <p data-i18n="item4Desc">توازن مثالي بين حلاوة الكراميل المملح وقوة الإسبريسو مع الحليب البارد والثلج.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="19" data-cal="5">
+                    <div class="card-img">
+                        <span class="badge-top" data-i18n="specialtyPick">اختيار الباريستا</span>
+                        <img src="في-60-إثيوبي.jpeg" alt="في 60 إثيوبي" loading="lazy">
+                        <span class="price">19 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item5Name">في 60 إثيوبي (بارد)</h3>
+                        <p data-i18n="item5Desc">قهوة مقطرة يدوياً من محصول إثيوبي فاخر بإيحاءات الفواكه الاستوائية والزهور.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="hot-drinks" class="menu-section">
+            <div class="section-header reveal">
+                <span class="section-tag" data-i18n="hotTag">دفء وأصالة</span>
+                <h2><i class="fa-solid fa-fire-flame-curved"></i> <span data-i18n="hotDrinksTitle">المشروبات الساخنة</span></h2>
+            </div>
+
+            <div class="menu-flex-center">
+                <article class="menu-card reveal" data-price="16" data-cal="130">
+                    <div class="card-img">
+                        <img src="كابتشينو.jpeg" alt="كابتشينو" loading="lazy">
+                        <span class="price">16 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item6Name">كابتشينو</h3>
+                        <p data-i18n="item6Desc">إسبريسو كلاسيكي متوازن مع الحليب المبخر ورغوة الحليب الكثيفة والناعمة.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="16" data-cal="120">
+                    <div class="card-img">
+                        <span class="badge-top" data-i18n="bestSeller">الأكثر طلباً</span>
+                        <img src="فلات-وايت.jpeg" alt="فلات وايت" loading="lazy">
+                        <span class="price">16 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item7Name">فلات وايت</h3>
+                        <p data-i18n="item7Desc">جرعتان من الإسبريسو الغني مغطاة بطبقة مخملية رقيقة من الحليب المبخر.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="15" data-cal="85">
+                    <div class="card-img">
+                        <img src="كورتادو.jpeg" alt="كورتادو" loading="lazy">
+                        <span class="price">15 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item8Name">كورتادو</h3>
+                        <p data-i18n="item8Desc">كميات متساوية من الإسبريسو المركز والحليب الدافئ لإبراز قوام القهوة الأصيل.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="18" data-cal="200">
+                    <div class="card-img">
+                        <img src="هوت-سبانش-لاتيه.jpeg" alt="هوت سبانش لاتيه" loading="lazy">
+                        <span class="price">18 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item9Name">هوت سبانش لاتيه</h3>
+                        <p data-i18n="item9Desc">دفء الإسبريسو مع الحليب المبخر الكريمي ولمسة غنية من الحليب المكثف.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="desserts" class="menu-section">
+            <div class="section-header reveal">
+                <span class="section-tag" data-i18n="dessertsTag">تحضر طازجة يومياً</span>
+                <h2><i class="fa-solid fa-cake-candles"></i> <span data-i18n="dessertsTitle">الحلويات والمخبوزات</span></h2>
+            </div>
+
+            <div class="menu-flex-center">
+                <article class="menu-card reveal" data-price="24" data-cal="340">
+                    <div class="card-img">
+                        <img src="تيراميسو-كلاسيك.jpeg" alt="تيراميسو كلاسيك" loading="lazy">
+                        <span class="price">24 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item10Name">تيراميسو كلاسيك</h3>
+                        <p data-i18n="item10Desc">طبقات بسكويت السافوياردي المشرب بالإسبريسو مع كريمة الماسكاربوني ورشة الكاكاو.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="25" data-cal="390">
+                    <div class="card-img">
+                        <span class="badge-top" data-i18n="bestSeller">الأكثر طلباً</span>
+                        <img src="سان-سيباستيان-تشيز-كيك.jpeg" alt="سان سيباستيان تشيز كيك" loading="lazy">
+                        <span class="price">25 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item11Name">سان سيباستيان تشيز كيك</h3>
+                        <p data-i18n="item11Desc">تشيز كيك إسباني مخبوز بقوام كريمي يذوب في الفم يُقدّم مع صوص الشوكولاتة البلجيكية.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+
+                <article class="menu-card reveal" data-price="23" data-cal="420">
+                    <div class="card-img">
+                        <img src="براوني-مع-الآيس-كريم.jpeg" alt="براوني مع الآيس كريم" loading="lazy">
+                        <span class="price">23 <small data-i18n="currency">ر.س</small></span>
+                    </div>
+                    <div class="card-body">
+                        <h3 data-i18n="item12Name">براوني مع الآيس كريم</h3>
+                        <p data-i18n="item12Desc">قطعة براوني شوكولاتة داكنة دافئة تعلوها كرة من آيس كريم الفانيليا الفاخر.</p>
+                        <button class="preview-btn" data-i18n="viewDetails">معاينة الصنف</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="reviews" class="reviews-section">
+            <div class="section-header reveal">
+                <span class="section-tag" data-i18n="reviewsTag">آراء نفتخر بها</span>
+                <h2><i class="fa-solid fa-star"></i> <span data-i18n="reviewsTitle">تقييمات عملائنا</span></h2>
+            </div>
+
+            <div class="menu-flex-center">
+                <div class="review-card reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="rev1Text">"الآيس سبانش لاتيه موزون بشكل خيالي، وسان سيباستيان تشيز كيك من ألذ ما ذقت! المكان هادئ وخدمة الباريستا سريعة وراقية."</p>
+                    <div class="reviewer">
+                        <div class="avatar">س</div>
+                        <div>
+                            <h4 data-i18n="rev1Name">سارة العتيبي</h4>
+                            <span data-i18n="revBadge">عميل مميز</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="rev2Text">"محصول الفي 60 الإثيوبي إيحاءاته واضحة ونظيفة جداً، واضح الاهتمام بدرجة التحميص والتحضير. أفضل وجهة يومية للقهوة المختصة."</p>
+                    <div class="reviewer">
+                        <div class="avatar">ع</div>
+                        <div>
+                            <h4 data-i18n="rev2Name">عبدالله الحارثي</h4>
+                            <span data-i18n="revBadge">عميل مميز</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card reveal">
+                    <div class="stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="review-text" data-i18n="rev3Text">"جربت البراوني مع الآيس كريم والفلات وايت وكانت تجربة تفوق التوقعات. الأجواء دافئة ومريحة للدراسة أو الجلسات الهادئة."</p>
+                    <div class="reviewer">
+                        <div class="avatar">ن</div>
+                        <div>
+                            <h4 data-i18n="rev3Name">نورة القحطاني</h4>
+                            <span data-i18n="revBadge">عميل مميز</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer reveal">
+        <div class="footer-container">
+            <div class="footer-box">
+                <h3><i class="fa-solid fa-mug-hot"></i> <span data-i18n="brandName">محمصة وكوفي</span></h3>
+                <p data-i18n="footerDesc">نشارككم شغف القهوة المختصة والحلويات الطازجة يومياً في أجواء تليق بذائقتكم.</p>
+            </div>
+
+            <div class="footer-box">
+                <h4 data-i18n="locationTitle">موقعنا على الخريطة</h4>
+                <a href="https://maps.app.goo.gl/Qr8kNeD8RgMKysAA6?g_st=iw" target="_blank" rel="noopener noreferrer" class="map-btn">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-i18n="openMap">افتح الموقع في خرائط جوجل</span>
+                </a>
+            </div>
+
+            <div class="footer-box">
+                <h4 data-i18n="socialTitle">تابعنا وتواصل معنا</h4>
+                <div class="social-icons">
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Snapchat"><i class="fa-brands fa-snapchat"></i></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="copyright">© 2026 جميع الحقوق محفوظة لمحمصة وكوفي</p>
+        </div>
+    </footer>
+
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-glass">
+            <button id="modal-close" class="modal-close" aria-label="إغلاق"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-img-wrap">
+                <img id="modal-img" src="" alt="">
+            </div>
+            <div class="modal-details">
+                <h3 id="modal-title"></h3>
+                <p id="modal-desc"></p>
+                <div class="modal-meta">
+                    <span class="meta-pill"><i class="fa-solid fa-tag"></i> <strong id="modal-price"></strong></span>
+                    <span class="meta-pill"><i class="fa-solid fa-fire-flame-simple"></i> <strong id="modal-cal"></strong> <small data-i18n="kcal">سعرة</small></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button id="back-to-top" class="back-to-top" aria-label="العودة للأعلى">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <script src="main.js"></script>
+</body>
+</html>
